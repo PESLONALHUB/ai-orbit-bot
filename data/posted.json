@@ -3662,5 +3662,17 @@
   {
     "url": "https://www.analyticsvidhya.com/blog/2026/11/world-models-llm-limitations",
     "title": "world models why yann lecun believes llms are a dead end"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser",
+    "title": "llamaindex releases ocria nano 1 8 1m parameter ocr model for cpus"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+    "title": "anthropic denies that claude is trained to sabotage work"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai",
+    "title": "ant group releases lingsante 3 1 flash an open weight moe model with 560b total parameters and 25b activations per token"
   }
 ]
