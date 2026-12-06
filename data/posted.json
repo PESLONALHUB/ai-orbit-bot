@@ -3698,5 +3698,17 @@
   {
     "url": "https://blogs.cisco.com/ai/cisco-and-anthropic-secure-claude-cowork-with-ai-defense",
     "title": "cisco and anthropic secure claude cowork with ai defense"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model",
+    "title": "amazon releases chronos 3 a 1 5b time series model steered by text"
+  },
+  {
+    "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+    "title": "nvidia announces model risk bench to help identify and mitigate safety risks"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+    "title": "openai and anthropic say newfound cryptography vulnerabilities aren t an immediate threat"
   }
 ]
