@@ -3766,5 +3766,17 @@
   {
     "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity",
     "title": "google launches new gemini titanium cyber model and a stricter tier for access"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support",
+    "title": "typesafe ai releases jev 1 16 decision model with 24 month support"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model",
+    "title": "google releases gemini decision 2 a multimodal model scoring 79 on aa"
+  },
+  {
+    "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026",
+    "title": "pytorch foundation ambassador community highlights december 2026"
   }
 ]
