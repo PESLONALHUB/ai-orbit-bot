@@ -3838,5 +3838,17 @@
   {
     "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
     "title": "how sap post trained amazon nova for abap and proprietary enterprise code with amazon nova forge"
+  },
+  {
+    "url": "https://machinelearningmastery.com/compared-to-what-why-shap-can-mislead-you-on-imbalanced-data",
+    "title": "compared to what why shap can mislead you on imbalanced data"
+  },
+  {
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "title": "an update on openai s approach to safety cases"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+    "title": "zuora closes the agent optimization loop turning production traces for agentic rl with amazon bedrock agentcore and amazon sagemaker ai"
   }
 ]
